@@ -1,0 +1,2 @@
+# arsya-terminal
+For Termux
